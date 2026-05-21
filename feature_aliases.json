@@ -1,0 +1,11 @@
+{
+  "features": {
+    "SOW JD": "SOWJD",
+    "RFQ": "Request For Quote",
+    "RFP": "Request For Quote",
+    "Sign Off": "Technical Sign Off",
+    "SignOff": "Technical Sign Off",
+    "SOW JD Change Management": "Change Management",
+    "SOWJD Change Management": "Change Management"
+  }
+}

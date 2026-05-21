@@ -1,0 +1,120 @@
+{
+  "SOWJD": {
+    "Create": "Action",
+    "Create SOWJD": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Reject": "Action",
+    "Delegate": "Action",
+    "Withdraw": "Action",
+    "Edit": "Action",
+    "Delete": "Action",
+    "Download SOWJD": "Action",
+    "Download": "Action",
+    "Edit Ownership": "Action"
+  },
+  "Request for Quote": {
+    "Float RFQ": "Action",
+    "Not Interested": "Action",
+    "Submit": "Action",
+    "Extend last date": "Action",
+    "Extend": "Action",
+    "Send Back": "Action",
+    "Evaluate RFQ": "Action",
+    "Withdraw": "Action",
+    "Edit Ownership": "Action"
+  },
+  "Sign off": {
+    "Initiate Sign off(RFQ grid & RFQ Detail)": "Action",
+    "Initiate": "Action",
+    "Initiate Sign off": "Action",
+    "Submit": "Action",
+    "Extend last date": "Action",
+    "Assign PO": "Action",
+    "DM Sign off": "Action",
+    "Partner Sign off": "Action",
+    "SPOC Sign off": "Action",
+    "Add PO": "Action",
+    "Delivery Completed": "Action",
+    "Onboarding Completed": "Action",
+    "Withdraw": "Action",
+    "Edit Ownership": "Action"
+  },
+  "Onboarding": {
+    "Create Onboarding Request": "Action",
+    "Submit": "Action",
+    "Extend Date of Joining": "Action",
+    "Update NTID": "Action",
+    "Check IN": "Action",
+    "Issue ID Card": "Action",
+    "Share NTID": "Action",
+    "Deactivate NTID": "Action",
+    "Initiate BGV": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Reject": "Action",
+    "Delegate": "Action"
+  },
+  "Deboarding": {
+    "Create Deboarding Request": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Delegate": "Action",
+    "Withdraw": "Action",
+    "Retain": "Action",
+    "Extend Last Working Day": "Action",
+    "Initiate ECL": "Action",
+    "SAP IDM": "Action",
+    "Transport": "Action",
+    "Accessories": "Action",
+    "Device": "Action",
+    "NTID": "Action",
+    "Employee card": "Action",
+    "Complete ECL": "Action"
+  },
+  "Resource Change Management": {
+    "Create Change Request": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Delegate": "Action",
+    "Withdraw": "Action"
+  },
+  "Change Management": {
+    "Create SOW JD Change Request": "Action",
+    "Edit": "Action",
+    "Cancel": "Action",
+    "Edit Ownership": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Reject": "Action",
+    "Delegate": "Action",
+    "Withdraw": "Action"
+  },
+  "Service Receipt Note": {
+    "Create SRN": "Action",
+    "Submit": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Delegate": "Action",
+    "Reject": "Action",
+    "Withdraw": "Action",
+    "Withdraw Request": "Action",
+    "Update Invoice Number": "Action",
+    "Modify Invoice Number": "Action",
+    "Download SRN": "Action"
+  },
+  "Master Data": {
+    "Add": "Action",
+    "View": "Action",
+    "Edit": "Action",
+    "Delete": "Action",
+    "Approve": "Action",
+    "Send Back": "Action",
+    "Import": "Action",
+    "Export": "Action"
+  },
+  "Report": {
+    "View": "Action",
+    "Export": "Action"
+  }
+}
